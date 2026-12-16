@@ -1,0 +1,23 @@
+info:
+  name: Update Product
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:4000/api/products/1797352770658
+  body:
+    type: json
+    data: |-
+      {
+        "price": 79.99,
+        "stock": 8
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
