@@ -1,0 +1,31 @@
+info:
+  name: Create Product
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:4000/api/products
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Teclado Mecánico",
+        "price": 85.5,
+        "stock": 10
+      }
+  auth: inherit
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:4000
+    - name: baseUrl
+      value: http:localhost:4000
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
